@@ -3,877 +3,692 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aswin K R</title>
+  <title>Aswin K R · Startup & Business Mentor</title>
+  <meta name="description" content="Aswin K R helps D2C and B2C founders solve go-to-market and scaling problems through structured, consulting-style problem solving.">
+  <meta property="og:title" content="Aswin K R · Startup & Business Mentor">
+  <meta property="og:description" content="GTM and scaling for D2C and B2C founders. Structured problem solving, hands-on when it matters.">
+  <meta property="og:image" content="https://aswin.live/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
   <style>
     :root {
-      --bg:        #111111;
-      --bg-card:   #191919;
-      --bg-raised: #222222;
-      --accent:    #c4a882;
-      --text:      #e8e8e8;
-      --text-2:    #888888;
-      --text-3:    #4a4a4a;
+      --bg:        #101010;
+      --bg-card:   #181818;
+      --bg-raised: #212121;
+      --accent:    #c9a97f;
+      --accent-dim:rgba(201,169,127,0.14);
+      --text:      #ececec;
+      --text-body: #c9c9c9;
+      --text-2:    #8f8f8f;
+      --text-3:    #555555;
       --border:    rgba(255,255,255,0.07);
-      --border-2:  rgba(255,255,255,0.12);
-      --font:      -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
-      --max:       720px;
-      --r:         10px;
+      --border-2:  rgba(255,255,255,0.13);
+      --sans:      'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --serif:     'Fraunces', Georgia, 'Times New Roman', serif;
+      --max:       760px;
+      --r:         12px;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
-
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: var(--font);
+      font-family: var(--sans);
       font-size: 16px;
-      line-height: 1.75;
+      line-height: 1.7;
       -webkit-font-smoothing: antialiased;
       min-height: 100vh;
     }
+    a { color: inherit; }
+    img { max-width: 100%; }
 
-    /* ── NAV ─────────────────────────────────────────────── */
+    /* ── NAV ── */
     nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(17,17,17,0.90);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(16,16,16,0.88);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
-
     .nav-inner {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 11px 20px;
-      display: flex;
-      gap: 4px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
+      max-width: var(--max); margin: 0 auto; padding: 10px 20px;
+      display: flex; align-items: center; gap: 4px;
+      overflow-x: auto; scrollbar-width: none;
     }
     .nav-inner::-webkit-scrollbar { display: none; }
-
+    .brand {
+      font-family: var(--serif); font-weight: 600; font-size: 16px;
+      margin-right: 10px; flex-shrink: 0; cursor: pointer; color: var(--text);
+      background: none; border: none;
+    }
     .tab {
-      flex-shrink: 0;
-      padding: 5px 15px;
-      border-radius: 20px;
-      border: none;
-      background: transparent;
-      color: var(--text-2);
-      font-family: var(--font);
-      font-size: 13.5px;
-      cursor: pointer;
-      transition: color 0.18s, background 0.18s;
-      letter-spacing: 0.01em;
+      flex-shrink: 0; padding: 5px 13px; border-radius: 20px; border: none;
+      background: transparent; color: var(--text-2);
+      font-family: var(--sans); font-size: 13.5px; cursor: pointer;
+      transition: color .18s, background .18s;
     }
     .tab:hover { color: var(--text); background: var(--bg-raised); }
-    .tab.on    { background: var(--accent); color: #111111; font-weight: 600; }
+    .tab.on    { background: var(--accent); color: #111; font-weight: 600; }
 
-    /* ── MAIN ────────────────────────────────────────────── */
-    main {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 40px 20px 90px;
-    }
+    main { max-width: var(--max); margin: 0 auto; padding: 44px 20px 90px; }
+    .page { display: none; }
+    .page.on { display: block; animation: fade .35s ease; }
+    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
-    .page         { display: none; }
-    .page.on      { display: block; }
+    /* ── TYPE ── */
+    .eyebrow {
+      font-size: 11.5px; font-weight: 600; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 14px;
+    }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.01em; }
+    .pg-title { font-size: 32px; line-height: 1.2; margin-bottom: 14px; }
+    .pg-lede  { font-size: 16.5px; color: var(--text-body); margin-bottom: 40px; max-width: 620px; }
+    .sec { margin-bottom: 64px; }
+    .sec-h { font-size: 24px; margin-bottom: 8px; }
+    .sec-sub { color: var(--text-2); font-size: 15px; margin-bottom: 24px; }
+    p.body { color: var(--text-body); margin-bottom: 16px; }
 
-    /* ── LOADING DOTS ────────────────────────────────────── */
-    .dots-loader { padding: 18px 0; display: flex; gap: 6px; align-items: center; }
-    .d {
-      width: 6px; height: 6px; border-radius: 50%;
-      background: var(--accent); opacity: 0.3;
-      animation: blink 1.2s ease-in-out infinite;
+    /* ── HERO ── */
+    .hero { display: grid; grid-template-columns: 1fr 168px; gap: 32px; align-items: center; margin-bottom: 40px; }
+    .hero h1 { font-size: 40px; line-height: 1.15; margin-bottom: 18px; }
+    .hero h1 em { font-style: italic; color: var(--accent); }
+    .hero p { color: var(--text-body); font-size: 16.5px; margin-bottom: 26px; }
+    .portrait {
+      width: 168px; height: 210px; border-radius: var(--r); overflow: hidden;
+      border: 1px solid var(--border-2);
     }
-    .d:nth-child(2) { animation-delay: 0.2s; }
-    .d:nth-child(3) { animation-delay: 0.4s; }
-    @keyframes blink { 0%,100%{opacity:0.2;transform:scale(0.8)} 50%{opacity:1;transform:scale(1)} }
+    .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 11px 20px; border-radius: 999px;
+      font-size: 14.5px; font-weight: 600; text-decoration: none; cursor: pointer;
+      border: 1px solid var(--accent); transition: background .2s, color .2s;
+      font-family: var(--sans);
+    }
+    .btn-solid { background: var(--accent); color: #111; }
+    .btn-solid:hover { background: #dcbd93; }
+    .btn-ghost { background: transparent; color: var(--accent); }
+    .btn-ghost:hover { background: var(--accent-dim); }
 
-    /* ── HOME HEADER ─────────────────────────────────────── */
-    .home-name    { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 5px; }
-    .home-tagline { font-size: 15px; color: var(--text-2); font-style: italic; margin-bottom: 32px; }
+    /* ── STATS ── */
+    .stats {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--border); border-radius: var(--r);
+      background: var(--bg-card); margin-bottom: 64px; overflow: hidden;
+    }
+    .stat { padding: 18px 16px; border-right: 1px solid var(--border); }
+    .stat:last-child { border-right: none; }
+    .stat-n { font-family: var(--serif); font-size: 26px; color: var(--accent); line-height: 1.2; }
+    .stat-l { font-size: 12.5px; color: var(--text-2); line-height: 1.45; margin-top: 4px; }
 
-    /* ── SLIDESHOW ───────────────────────────────────────── */
-    .slideshow {
-      position: relative;
-      width: 100%;
-      height: 420px;
-      border-radius: var(--r);
-      overflow: hidden;
-      margin-bottom: 40px;
-    }
-
-    .slide {
-      position: absolute;
-      inset: 0;
-      opacity: 0;
-      transition: opacity 0.85s ease;
-    }
-    .slide.on { opacity: 1; }
-
-    .slide img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      display: block;
-      user-select: none;
-      -webkit-user-drag: none;
-    }
-    .slide.cover   img { object-position: center center; }
-    .slide.portrait img { object-position: center top; }
-
-    .slide-dots {
-      position: absolute;
-      bottom: 14px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      gap: 8px;
-      z-index: 5;
-    }
-    .sdot {
-      width: 7px; height: 7px;
-      border-radius: 50%;
-      border: none;
-      background: rgba(255,255,255,0.35);
-      cursor: pointer;
-      transition: background 0.3s, transform 0.3s;
-      padding: 0;
-    }
-    .sdot.on { background: var(--accent); transform: scale(1.25); }
-
-    /* ── BIO ─────────────────────────────────────────────── */
-    .bio { margin-bottom: 48px; }
-    .bio p {
-      color: #cacaca;
-      font-size: 15.5px;
-      line-height: 1.8;
-      margin-bottom: 18px;
-    }
-    .bio p:last-child { margin-bottom: 0; }
-    .bio a {
-      color: var(--accent);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(196,168,130,0.3);
-      transition: border-color 0.2s;
-    }
-    .bio a:hover { border-bottom-color: var(--accent); }
-
-    /* ── SECTION ─────────────────────────────────────────── */
-    .sec       { margin-bottom: 48px; }
-    .sec-label {
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 18px;
-    }
-
-    /* ── READING ITEMS ───────────────────────────────────── */
-    .reading-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 13px 15px;
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      margin-bottom: 10px;
-    }
-    .reading-item:last-child { margin-bottom: 0; }
-    .spine {
-      width: 4px; border-radius: 2px;
-      background: #f59e0b;
-      flex-shrink: 0;
-      align-self: stretch;
-      min-height: 36px;
-    }
-    .spine.accent { background: var(--accent); }
-    .r-info  { flex: 1; min-width: 0; }
-    .r-title { font-size: 14.5px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .r-auth  { font-size: 13px; color: var(--text-2); margin-top: 2px; }
-    .r-prog  { font-size: 12px; color: var(--accent); flex-shrink: 0; }
-
-    /* ── CARD (projects) ─────────────────────────────────── */
+    /* ── GRID CARDS ── */
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 15px 16px;
-      margin-bottom: 10px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 18px 18px;
     }
-    .card:last-child { margin-bottom: 0; }
-    .card-head {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 6px;
-    }
-    .card-title { font-size: 15px; font-weight: 500; }
-    .card-desc  { font-size: 13.5px; color: var(--text-2); line-height: 1.65; }
+    .card h3 { font-size: 17px; margin-bottom: 6px; }
+    .card p  { font-size: 14px; color: var(--text-2); line-height: 1.6; }
+    .card .ic { font-size: 18px; margin-bottom: 8px; display: block; color: var(--accent); }
 
-    /* ── TAGS ────────────────────────────────────────────── */
+    /* ── METHOD ── */
+    .steps { counter-reset: step; }
+    .step {
+      display: grid; grid-template-columns: 44px 1fr; gap: 14px;
+      padding: 16px 0; border-bottom: 1px solid var(--border);
+    }
+    .step:last-child { border-bottom: none; }
+    .step-n {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 1px solid var(--accent); color: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--serif); font-size: 15px;
+    }
+    .step h3 { font-size: 17px; margin-bottom: 3px; }
+    .step p  { font-size: 14.5px; color: var(--text-2); }
+    .step .out { font-size: 13px; color: var(--accent); margin-top: 6px; }
+
+    /* ── CASES ── */
+    .case {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 20px; margin-bottom: 12px;
+    }
+    .case-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; margin-bottom: 4px; }
+    .case h3 { font-size: 19px; line-height: 1.35; }
+    .case-ctx { font-size: 13px; color: var(--text-2); margin-bottom: 14px; }
+    .case-row { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 7px 0; border-top: 1px solid var(--border); }
+    .case-k { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); padding-top: 3px; }
+    .case-v { font-size: 14.5px; color: var(--text-body); }
+    .case-link { display: inline-block; margin-top: 10px; font-size: 13.5px; color: var(--accent); text-decoration: none; }
     .tag {
-      font-size: 10.5px;
-      font-weight: 500;
-      padding: 2px 9px;
-      border-radius: 10px;
-      flex-shrink: 0;
-      white-space: nowrap;
+      font-size: 10.5px; font-weight: 600; padding: 3px 9px; border-radius: 10px;
+      background: var(--accent-dim); color: var(--accent); white-space: nowrap; flex-shrink: 0;
     }
-    .tag-p  { background: rgba(196,168,130,0.14); color: var(--accent); }
-    .tag-pr { background: rgba(100,160,210,0.14); color: #8ab4d4; }
-
-    /* ── QUOTES (home) ───────────────────────────────────── */
-    .qhome-item {
-      border-left: 2px solid var(--accent);
-      padding-left: 18px;
-      margin-bottom: 22px;
+    .tag-b { background: rgba(110,160,210,.14); color: #8ab4d4; }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    .chip {
+      font-family: var(--sans); font-size: 13px; padding: 5px 13px; border-radius: 20px;
+      border: 1px solid var(--border-2); background: transparent; color: var(--text-2); cursor: pointer;
     }
-    .qhome-item:last-child { margin-bottom: 0; }
-    .qhome-text   { font-size: 15px; font-style: italic; color: #c8c8c8; line-height: 1.75; }
-    .qhome-author { font-size: 13px; color: var(--text-2); margin-top: 7px; }
+    .chip.on { border-color: var(--accent); color: var(--accent); }
 
-    /* ── SOCIAL ──────────────────────────────────────────── */
-    .social { display: flex; gap: 18px; flex-wrap: wrap; }
-    .slink {
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 14px;
-      border-bottom: 1px solid rgba(196,168,130,0.28);
-      padding-bottom: 1px;
-      transition: border-color 0.2s;
+    /* ── VENTURES ── */
+    .venture { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .venture:last-child { border-bottom: none; }
+    .venture h3 { font-size: 17px; }
+    .venture .role { font-size: 12.5px; color: var(--accent); text-align: right; white-space: nowrap; }
+    .venture p { grid-column: 1 / -1; font-size: 14.5px; color: var(--text-2); }
+
+    /* ── ENGAGEMENTS ── */
+    .eng { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .eng .card h3 { font-size: 17px; }
+    .eng .meta { font-size: 12.5px; color: var(--accent); margin-bottom: 8px; }
+    .eng ul { list-style: none; margin-top: 10px; }
+    .eng li { font-size: 13.5px; color: var(--text-2); padding-left: 14px; position: relative; margin-bottom: 4px; }
+    .eng li::before { content: '–'; position: absolute; left: 0; color: var(--text-3); }
+
+    /* ── FIT ── */
+    .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fit ul { list-style: none; }
+    .fit li { font-size: 14.5px; color: var(--text-body); padding: 6px 0 6px 22px; position: relative; }
+    .fit .yes li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); }
+    .fit .no  li::before { content: '×'; position: absolute; left: 2px; color: var(--text-3); }
+
+    /* ── CTA BAND ── */
+    .band {
+      border: 1px solid var(--border-2); border-radius: var(--r);
+      padding: 28px 26px; background: linear-gradient(135deg, rgba(201,169,127,.10), rgba(201,169,127,.02));
     }
-    .slink:hover { border-bottom-color: var(--accent); }
+    .band h2 { font-size: 24px; margin-bottom: 8px; }
+    .band p { color: var(--text-body); margin-bottom: 20px; font-size: 15px; }
 
-    /* ── PAGE TITLE ──────────────────────────────────────── */
-    .pg-title { font-size: 22px; font-weight: 700; margin-bottom: 28px; letter-spacing: -0.01em; }
-
-    /* ── WRITING ─────────────────────────────────────────── */
-    .writing-note { font-size: 13px; color: var(--text-2); font-style: italic; margin-bottom: 28px; }
-    .witem {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 24px;
-      margin-bottom: 24px;
-    }
+    /* ── LISTS (writing, books, quotes, garden) ── */
+    .witem { border-bottom: 1px solid var(--border); padding: 0 0 22px; margin-bottom: 22px; }
     .witem:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-    .witem-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
-    .wtitle-link {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 15.5px;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-    .wtitle-link:hover { color: var(--accent); }
-    .wtitle-nolink { font-size: 15.5px; font-weight: 500; color: var(--text); }
-    .wdate { font-size: 13px; color: var(--text-2); margin-bottom: 5px; }
-    .wdesc { font-size: 13.5px; color: var(--text-2); line-height: 1.6; }
+    .witem-head { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
+    .wtitle { font-size: 16px; font-weight: 500; text-decoration: none; color: var(--text); }
+    a.wtitle:hover { color: var(--accent); }
+    .wdate { font-size: 12.5px; color: var(--text-2); margin-bottom: 4px; }
+    .wdesc { font-size: 14px; color: var(--text-2); }
 
-    /* ── PROJECTS PAGE ───────────────────────────────────── */
-    .psec-head {
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--text);
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 16px;
-    }
-    .psec-block { margin-bottom: 40px; }
+    .bcard { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 15px; display: flex; gap: 13px; margin-bottom: 10px; }
+    .bspine { width: 4px; border-radius: 2px; flex-shrink: 0; align-self: stretch; min-height: 36px; background: var(--accent); }
+    .bspine.now { background: #e0a23c; }
+    .binfo { flex: 1; min-width: 0; }
+    .btitle { font-size: 14.5px; font-weight: 500; }
+    .bauthor { font-size: 13px; color: var(--text-2); margin-bottom: 5px; }
+    .bmeta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .bstars { color: #e0a23c; font-size: 13px; letter-spacing: 1px; }
+    .bcat { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: rgba(255,255,255,.06); color: var(--text-2); }
+    .bprog { font-size: 12px; color: var(--accent); }
+    .bnote { font-size: 13px; color: var(--text-2); font-style: italic; margin-top: 6px; }
+    .lbl { font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+    .block { margin-bottom: 44px; }
 
-    /* ── GARDEN ──────────────────────────────────────────── */
-    .gitem {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 32px;
-      margin-bottom: 32px;
-    }
-    .gitem:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-    .gdomain {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .gtitle { font-size: 18px; font-weight: 500; margin-bottom: 12px; }
-    .gbody  { font-size: 15px; color: #c8c8c8; line-height: 1.8; white-space: pre-line; }
-    .garden-footer {
-      margin-top: 48px;
-      font-size: 13px;
-      color: var(--text-3);
-      font-style: italic;
-      text-align: center;
-    }
+    .qitem { border-left: 2px solid var(--accent); padding-left: 18px; margin-bottom: 24px; }
+    .qtext { font-family: var(--serif); font-size: 17px; font-style: italic; color: var(--text-body); }
+    .qauth { font-size: 13px; color: var(--text-2); margin-top: 6px; }
 
-    /* ── BOOKS ───────────────────────────────────────────── */
-    .books-h    { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 32px; }
-    .bsec-block { margin-bottom: 40px; }
-    .bcard {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 15px;
-      display: flex;
-      gap: 13px;
-      margin-bottom: 10px;
-    }
-    .bcard:last-child { margin-bottom: 0; }
-    .bspine { width: 4px; border-radius: 2px; flex-shrink: 0; align-self: stretch; min-height: 36px; }
-    .binfo    { flex: 1; min-width: 0; }
-    .btitle   { font-size: 14.5px; font-weight: 500; margin-bottom: 2px; }
-    .bauthor  { font-size: 13px; color: var(--text-2); margin-bottom: 6px; }
-    .bmeta    { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .bstars   { color: #f59e0b; font-size: 13px; letter-spacing: 1px; }
-    .bcat     { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: rgba(255,255,255,0.06); color: var(--text-2); }
-    .bprog    { font-size: 12px; color: var(--accent); }
-    .bnote    { font-size: 13px; color: var(--text-2); font-style: italic; line-height: 1.55; margin-top: 7px; }
+    .gitem { border-bottom: 1px solid var(--border); padding-bottom: 28px; margin-bottom: 28px; }
+    .gitem:last-child { border-bottom: none; }
+    .gdomain { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+    .gtitle { font-family: var(--serif); font-size: 20px; margin-bottom: 10px; }
+    .gbody { font-size: 15px; color: var(--text-body); white-space: pre-line; }
+    .foot-note { margin-top: 40px; font-size: 13px; color: var(--text-3); font-style: italic; text-align: center; }
 
-    /* ── QUOTES PAGE ─────────────────────────────────────── */
-    .qpage-item  { border-bottom: 1px solid var(--border); padding-bottom: 32px; margin-bottom: 32px; }
-    .qpage-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-    .qpage-text  { font-size: 17.5px; font-style: italic; color: #c8c8c8; line-height: 1.85; margin-bottom: 12px; }
-    .qpage-auth  { font-size: 14px; color: var(--text-2); }
+    /* ── ABOUT ── */
+    .about-cover { width: 100%; height: 260px; border-radius: var(--r); overflow: hidden; margin-bottom: 32px; }
+    .about-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .chapter { display: grid; grid-template-columns: 150px 1fr; gap: 18px; padding: 18px 0; border-top: 1px solid var(--border); }
+    .chapter-head { font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); padding-top: 4px; }
+    .chapter-body { font-size: 15px; color: var(--text-body); }
+    .pcard { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    .pcard h3 { font-family: var(--sans); font-size: 14.5px; font-weight: 600; margin-bottom: 4px; }
+    .pcard p { font-size: 13.5px; color: var(--text-2); }
 
-    /* ── ABOUT PAGE ──────────────────────────────────────── */
-    .about-opener {
-      font-size: 16.5px;
-      color: #cacaca;
-      line-height: 1.8;
-      margin-bottom: 40px;
-    }
-    .chapter      { margin-bottom: 34px; }
-    .chapter-head {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-    .chapter-body { font-size: 15px; color: #cacaca; line-height: 1.8; }
+    /* ── FOOTER ── */
+    footer { border-top: 1px solid var(--border); margin-top: 20px; }
+    .foot { max-width: var(--max); margin: 0 auto; padding: 26px 20px 40px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13.5px; color: var(--text-2); }
+    .foot a { color: var(--accent); text-decoration: none; margin-left: 16px; }
+    .foot a:first-child { margin-left: 0; }
 
-    .about-foot {
-      margin-top: 40px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-    }
+    .empty { font-size: 14px; color: var(--text-3); font-style: italic; padding: 6px 0; }
+    .dots { display: flex; gap: 6px; padding: 14px 0; }
+    .dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); opacity: .3; animation: blink 1.2s infinite; }
+    .dots i:nth-child(2) { animation-delay: .2s; } .dots i:nth-child(3) { animation-delay: .4s; }
+    @keyframes blink { 50% { opacity: 1; } }
 
-    /* ── EMPTY STATE ─────────────────────────────────────── */
-    .empty { font-size: 14px; color: var(--text-3); font-style: italic; padding: 8px 0; }
-
-    /* ── RESPONSIVE ──────────────────────────────────────── */
-    @media (max-width: 600px) {
-      nav .nav-inner { padding: 9px 14px; }
-      main  { padding: 28px 16px 70px; }
-      .home-name { font-size: 22px; }
-      .slideshow { height: 280px; }
-      .qpage-text { font-size: 15.5px; }
-      .about-opener { font-size: 15px; }
-      .gtitle { font-size: 16px; }
+    @media (max-width: 680px) {
+      main { padding: 30px 16px 70px; }
+      .nav-inner { padding: 9px 16px; }
+      .hero { grid-template-columns: 1fr; gap: 22px; }
+      .portrait { width: 112px; height: 136px; order: -1; }
+      .hero h1 { font-size: 31px; }
+      .pg-title { font-size: 27px; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .stat:nth-child(2) { border-right: none; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+      .grid2, .eng, .fit { grid-template-columns: 1fr; }
+      .chapter { grid-template-columns: 1fr; gap: 4px; }
+      .case-row { grid-template-columns: 1fr; gap: 2px; }
+      .about-cover { height: 180px; }
+      .foot a { margin-left: 0; margin-right: 16px; }
     }
   </style>
 </head>
 <body>
 
-<!-- ── NAV ──────────────────────────────────────────────────────────────────── -->
 <nav>
   <div class="nav-inner">
-    <button class="tab on"  data-p="home">Home</button>
-    <button class="tab"     data-p="writing">Writing</button>
-    <button class="tab"     data-p="projects">Projects</button>
-    <button class="tab"     data-p="garden">Garden</button>
-    <button class="tab"     data-p="books">Books</button>
-    <button class="tab"     data-p="quotes">Quotes</button>
-    <button class="tab"     data-p="about">About</button>
+    <button class="brand" data-p="home">Aswin K R</button>
+    <button class="tab on" data-p="home">Home</button>
+    <button class="tab" data-p="mentoring">Mentoring</button>
+    <button class="tab" data-p="cases">Case Studies</button>
+    <button class="tab" data-p="writing">Writing</button>
+    <button class="tab" data-p="library">Library</button>
+    <button class="tab" data-p="about">About</button>
   </div>
 </nav>
 
 <main>
 
-  <!-- ── HOME ─────────────────────────────────────────────────────────────── -->
+  <!-- ═════════════ HOME ═════════════ -->
   <section class="page on" id="p-home">
 
-    <h1 class="home-name">Aswin K R</h1>
-    <p class="home-tagline">a 33 year old, still trying to figure out life and purpose</p>
-
-    <!-- SLIDESHOW -->
-    <div class="slideshow" id="slideshow">
-      <div class="slide cover on" id="sl-0">
-        <img src="cover.jpg" alt="Cover photo" draggable="false">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Startup &amp; Business Mentor</div>
+        <h1>Helping D2C and B2C founders solve growth problems, <em>with structure, not guesswork.</em></h1>
+        <p>I've spent eight years scaling a consumer startup from early stage to 15 million learners, and I run D2C ventures of my own. I work with founders on go-to-market and scaling, breaking messy business problems into clear decisions and the next few moves that matter.</p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="mailto:hello@aswinkr.in?subject=Mentoring%20session%20request">Book a session</a>
+          <button class="btn btn-ghost" data-go="mentoring">How I work</button>
+        </div>
       </div>
-      <div class="slide portrait" id="sl-1">
-        <img src="profile.jpg" alt="Profile photo" draggable="false">
-      </div>
-      <div class="slide-dots">
-        <button class="sdot on" data-s="0" aria-label="Slide 1"></button>
-        <button class="sdot"    data-s="1" aria-label="Slide 2"></button>
-      </div>
+      <div class="portrait"><img src="profile.jpg" alt="Aswin K R"></div>
     </div>
 
-    <!-- BIO -->
-    <div class="bio">
-      <p>Eight years at <a href="https://entri.app" target="_blank" rel="noopener">Entri</a> — joined as a Team Lead when the company was still figuring out what it was, stayed through every stage that followed. The work has been cross-functional the whole way: revenue, strategy, marketing, operations, product, and now learning impact. Currently leading the department asking how you deliver maximum learning value to a user — in their own language, in less time, at lower cost — for 15 million learners across vernacular India.</p>
-      <p>Before Entri: taught UPSC subjects at coaching institutes, co-founded a learning space in Ernakulam that was part bookshop, part café, part thinking room, and spent nearly two years at Accenture in Bengaluru.</p>
-      <p>The other serious occupation is reading. Also thinking about platform economics, language as infrastructure, EdTech, governance, and the Indian Constitution. Writing occasionally. Speaking when invited.</p>
-      <p>This site is where I think in public. And as someone said — <em>"Do not seek me in my words; I am hidden within my thoughts."</em></p>
+    <div class="stats">
+      <div class="stat"><div class="stat-n">8+ yrs</div><div class="stat-l">Scaling a consumer startup from early stage</div></div>
+      <div class="stat"><div class="stat-n">15M+</div><div class="stat-l">Learners on the platform I helped build</div></div>
+      <div class="stat"><div class="stat-n">₹1 Cr</div><div class="stat-l">Monthly revenue from a vertical built from zero</div></div>
+      <div class="stat"><div class="stat-n">130+</div><div class="stat-l">People led across a tribe–squad org</div></div>
     </div>
 
-    <!-- CURRENTLY READING -->
     <div class="sec">
-      <div class="sec-label">Currently Reading</div>
-      <div id="h-reading"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
-    </div>
-
-    <!-- CURRENT PROJECTS -->
-    <div class="sec">
-      <div class="sec-label">Current Projects</div>
-      <div id="h-projects"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
-    </div>
-
-    <!-- FAVOURITE QUOTES -->
-    <div class="sec">
-      <div class="sec-label">Favourite Quotes</div>
-      <div id="h-quotes"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
-    </div>
-
-    <!-- SOCIAL -->
-    <div class="sec">
-      <div class="social">
-        <a class="slink" href="https://www.linkedin.com/in/aswinkr/" target="_blank" rel="noopener">↗ LinkedIn</a>
-        <a class="slink" href="mailto:hello@aswinkr.in">✉ hello@aswinkr.in</a>
+      <div class="eyebrow">Where I help</div>
+      <h2 class="sec-h">The problems founders bring to me</h2>
+      <p class="sec-sub">Mostly D2C and B2C, mostly at the stage where early traction needs to become a repeatable engine.</p>
+      <div class="grid2">
+        <div class="card"><span class="ic">◎</span><h3>Go-to-market</h3><p>Who exactly to sell to first, how to position against alternatives, and which channel to bet on.</p></div>
+        <div class="card"><span class="ic">↗</span><h3>Growth &amp; acquisition</h3><p>Finding the channels that actually convert, fixing leaky funnels, and running disciplined experiments.</p></div>
+        <div class="card"><span class="ic">₹</span><h3>Pricing &amp; unit economics</h3><p>Pricing, CAC, margins and cost-to-serve, so growth makes money instead of burning it.</p></div>
+        <div class="card"><span class="ic">⧉</span><h3>Scaling the organisation</h3><p>Team structure, operating cadence, metrics and squads that let the business grow beyond the founder.</p></div>
+        <div class="card"><span class="ic">◇</span><h3>D2C brand building</h3><p>Sourcing story, product-market fit, repeat purchase and community for consumer brands.</p></div>
+        <div class="card"><span class="ic">⇄</span><h3>Partnerships</h3><p>Structuring partner programmes and revenue-share models that open new distribution.</p></div>
       </div>
     </div>
 
+    <div class="sec">
+      <div class="eyebrow">Approach</div>
+      <h2 class="sec-h">Systematic problem solving</h2>
+      <p class="sec-sub">The same consulting-style method I use inside a scaling company, applied to your problem.</p>
+      <div class="steps">
+        <div class="step"><div class="step-n">1</div><div><h3>Define the real problem</h3><p>Turn "sales are slow" into a sharp, measurable problem statement with a clear decision owner.</p></div></div>
+        <div class="step"><div class="step-n">2</div><div><h3>Break it down</h3><p>Build an issue tree so nothing is missed and nothing overlaps.</p></div></div>
+        <div class="step"><div class="step-n">3</div><div><h3>Prioritise and test</h3><p>Focus on the few branches with the highest impact, form hypotheses and check them against data.</p></div></div>
+        <div class="step"><div class="step-n">4</div><div><h3>Decide and act</h3><p>Leave with a recommendation, an owner and a short list of experiments, then review what moved.</p></div></div>
+      </div>
+      <p style="margin-top:18px"><button class="btn btn-ghost" data-go="mentoring">See the full approach →</button></p>
+    </div>
+
+    <div class="sec">
+      <div class="eyebrow">Selected work</div>
+      <h2 class="sec-h">Case studies</h2>
+      <p class="sec-sub">Problems I've worked through, and businesses I've taken apart to learn from.</p>
+      <div id="h-cases"><div class="dots"><i></i><i></i><i></i></div></div>
+      <p style="margin-top:6px"><button class="btn btn-ghost" data-go="cases">All case studies →</button></p>
+    </div>
+
+    <div class="sec">
+      <div class="eyebrow">Built, not just advised</div>
+      <h2 class="sec-h">Ventures &amp; operating experience</h2>
+      <p class="sec-sub">I've sat in the founder's seat, so my advice comes from running things, not only reading about them.</p>
+      <div class="venture"><h3>Entri</h3><span class="role">8 years · Leadership</span><p>Joined as a Team Lead at an early stage. Worked across revenue, strategy, marketing, operations and product, owned P&amp;L across consumer verticals, and now lead Learning &amp; Impact.</p></div>
+      <div class="venture"><h3>Bhoomi's Spice Garden</h3><span class="role">Founder · D2C</span><p>A premium D2C spice brand sourcing directly from farmers in Wayanad.</p></div>
+      <div class="venture"><h3>BookMyWish</h3><span class="role">Founder · B2C platform</span><p>An online platform for booking temple rituals and darshan, built on direct temple partnerships.</p></div>
+      <div class="venture"><h3>Insight Learning Habitat</h3><span class="role">Co-founder</span><p>A bookshop-café and thinking space in Ernakulam for students, scholars and teachers.</p></div>
+    </div>
+
+    <div class="band">
+      <h2>Working on a GTM or scaling problem?</h2>
+      <p>Tell me a little about your business and where you're stuck. If I can help, we'll set up a session.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="mailto:hello@aswinkr.in?subject=Mentoring%20session%20request">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/aswinkr/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
   </section>
 
-  <!-- ── WRITING ───────────────────────────────────────────────────────────── -->
+  <!-- ═════════════ MENTORING ═════════════ -->
+  <section class="page" id="p-mentoring">
+    <div class="eyebrow">Mentoring</div>
+    <h1 class="pg-title">How I work with founders</h1>
+    <p class="pg-lede">Founders rarely lack ideas. What usually helps is someone who can separate the real problem from the noise, bring a structure to think it through, and push for a decision. That is the role I play.</p>
+
+    <div class="sec">
+      <h2 class="sec-h">The method</h2>
+      <p class="sec-sub">Each step has a clear output, so every session ends with something you can use.</p>
+      <div class="steps">
+        <div class="step"><div class="step-n">1</div><div><h3>Define</h3><p>Agree on the one problem worth solving now, and what success looks like in numbers.</p><div class="out">Output: a one-line problem statement and success metric</div></div></div>
+        <div class="step"><div class="step-n">2</div><div><h3>Structure</h3><p>Break the problem into a mutually exclusive, collectively exhaustive issue tree.</p><div class="out">Output: an issue tree of possible causes and levers</div></div></div>
+        <div class="step"><div class="step-n">3</div><div><h3>Prioritise</h3><p>Rank branches by impact and effort. Ignore the rest for now.</p><div class="out">Output: two or three priority areas</div></div></div>
+        <div class="step"><div class="step-n">4</div><div><h3>Analyse</h3><p>State hypotheses, then test them against your data, customers and the market.</p><div class="out">Output: what's true, what's not, and what we still don't know</div></div></div>
+        <div class="step"><div class="step-n">5</div><div><h3>Decide</h3><p>Turn findings into a recommendation, an owner and a short experiment plan.</p><div class="out">Output: decision, owner, next 2–4 week actions</div></div></div>
+        <div class="step"><div class="step-n">6</div><div><h3>Review</h3><p>Look at what moved, learn from what didn't, and pick the next problem.</p><div class="out">Output: a tracker the team keeps using</div></div></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2 class="sec-h">Ways to work together</h2>
+      <p class="sec-sub">Start small. Go deeper only when it's useful.</p>
+      <div class="eng">
+        <div class="card">
+          <div class="meta">60–90 min · 1:1</div>
+          <h3>Mentoring session</h3>
+          <p>A focused session on one problem you're stuck on.</p>
+          <ul><li>Problem framing</li><li>Structured options</li><li>Clear next steps</li></ul>
+        </div>
+        <div class="card">
+          <div class="meta">Scoped · hands-on</div>
+          <h3>Problem-solving sprint</h3>
+          <p>I work alongside your team on a defined problem over a few weeks.</p>
+          <ul><li>GTM or growth plan</li><li>Experiments and metrics</li><li>Team and process design</li></ul>
+        </div>
+        <div class="card">
+          <div class="meta">Programmes &amp; cohorts</div>
+          <h3>Founder workshops</h3>
+          <p>Case-based sessions for incubators and founder cohorts.</p>
+          <ul><li>Case dissections</li><li>Problem-solving frameworks</li><li>GTM teardown clinics</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2 class="sec-h">Is this a good fit?</h2>
+      <div class="fit">
+        <div class="card yes"><h3>Good fit</h3><ul>
+          <li>D2C and B2C founders with early traction</li>
+          <li>Teams stuck on GTM, growth or scale</li>
+          <li>Founders who want to be challenged</li>
+          <li>Incubators and mentorship programmes</li>
+        </ul></div>
+        <div class="card no"><h3>Probably not</h3><ul>
+          <li>Looking for fundraising introductions only</li>
+          <li>Deep enterprise B2B sales cycles</li>
+          <li>Wanting answers without doing the work</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="band">
+      <h2>Let's talk about your problem</h2>
+      <p>Send a short note about your business, your stage, and the problem on your mind. I'll reply with whether and how I can help.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="mailto:hello@aswinkr.in?subject=Mentoring%20session%20request">Book a session</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/aswinkr/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════ CASES ═════════════ -->
+  <section class="page" id="p-cases">
+    <div class="eyebrow">Case Studies</div>
+    <h1 class="pg-title">Problems, taken apart</h1>
+    <p class="pg-lede">Problems I've worked on as an operator, and business cases I've dissected to understand what really drove the outcome. Each follows the same shape: the problem, the approach, and what happened.</p>
+    <div class="filters" id="case-filters"></div>
+    <div id="c-list"><div class="dots"><i></i><i></i><i></i></div></div>
+  </section>
+
+  <!-- ═════════════ WRITING ═════════════ -->
   <section class="page" id="p-writing">
-    <h2 class="pg-title">Writing</h2>
-    <p class="writing-note">Published on LinkedIn. Click any title to read.</p>
-    <div id="w-list"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
+    <div class="eyebrow">Writing &amp; Talks</div>
+    <h1 class="pg-title">Thinking in public</h1>
+    <p class="pg-lede">Essays, notes and talks on business, learning and building in India.</p>
+    <div id="w-list"><div class="dots"><i></i><i></i><i></i></div></div>
+
+    <div class="block" style="margin-top:56px">
+      <div class="lbl">Garden · working notes</div>
+      <div id="garden-list"></div>
+    </div>
   </section>
 
-  <!-- ── PROJECTS ──────────────────────────────────────────────────────────── -->
-  <section class="page" id="p-projects">
-    <h2 class="pg-title">Projects</h2>
-    <div id="proj-content"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
+  <!-- ═════════════ LIBRARY ═════════════ -->
+  <section class="page" id="p-library">
+    <div class="eyebrow">Library</div>
+    <h1 class="pg-title">What I'm reading</h1>
+    <p class="pg-lede">Business, history, governance and more. Good mentoring borrows from everywhere.</p>
+    <div id="books-content"><div class="dots"><i></i><i></i><i></i></div></div>
+    <div class="block">
+      <div class="lbl">Lines worth keeping</div>
+      <div id="q-list"></div>
+    </div>
   </section>
 
-  <!-- ── GARDEN ────────────────────────────────────────────────────────────── -->
-  <section class="page" id="p-garden">
-    <h2 class="pg-title">Garden</h2>
-    <div id="garden-list"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
-    <p class="garden-footer">This garden grows in public, slowly, and never quite finishes.</p>
-  </section>
-
-  <!-- ── BOOKS ─────────────────────────────────────────────────────────────── -->
-  <section class="page" id="p-books">
-    <h2 class="books-h">Books 2026</h2>
-    <div id="books-content"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
-  </section>
-
-  <!-- ── QUOTES ────────────────────────────────────────────────────────────── -->
-  <section class="page" id="p-quotes">
-    <h2 class="pg-title">Quotes</h2>
-    <div id="q-list"><div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
-  </section>
-
-  <!-- ── ABOUT ─────────────────────────────────────────────────────────────── -->
+  <!-- ═════════════ ABOUT ═════════════ -->
   <section class="page" id="p-about">
-    <h2 class="pg-title">About</h2>
-    <p class="about-opener">33. From Kerala. Cross-functional leader, EdTech builder, reader of too many things. Still figuring out what all of it adds up to — and mostly okay with that.</p>
+    <div class="eyebrow">About</div>
+    <h1 class="pg-title">Operator first, mentor second</h1>
+    <div class="about-cover"><img src="cover.jpg" alt="Aswin K R"></div>
+    <p class="pg-lede">I'm Aswin, based in Ernakulam, Kerala. Most of my career has been spent inside one fast-growing consumer startup, doing whatever the business needed next. Alongside it I've started businesses of my own. Mentoring is how I put that experience to work for other founders.</p>
 
-    <div class="chapter">
-      <div class="chapter-head">Before Everything</div>
-      <p class="chapter-body">Started at Accenture as an Associate Software Engineer in Bengaluru — a brief but useful education in how large organisations actually function versus how they think they function.</p>
-    </div>
+    <div class="chapter"><div class="chapter-head">Entri · 2018 – now</div><div class="chapter-body">Joined as a Team Lead when the company was still finding its shape, and stayed through every stage. Built Entri TV, moved into strategy and business development, owned P&amp;L across consumer verticals, built a vertical from zero to ₹1 Cr in monthly revenue, set up a content partnerships programme with 25+ partners, and co-designed the tribe–squad operating model. Today I lead Learning &amp; Impact for 15M+ learners across vernacular India.</div></div>
+    <div class="chapter"><div class="chapter-head">Founder</div><div class="chapter-body">Bhoomi's Spice Garden, a D2C spice brand sourcing from Wayanad farmers. BookMyWish, a temple ritual and darshan booking platform. Co-founded Insight Learning Habitat, a bookshop-café in Ernakulam.</div></div>
+    <div class="chapter"><div class="chapter-head">Teaching · 2016 – 2019</div><div class="chapter-body">Taught GK and current affairs to UPSC aspirants at Naipunya IAS Academy and Career Launcher. Teaching is still how I think about mentoring: make the structure clear, then let people find the answer.</div></div>
+    <div class="chapter"><div class="chapter-head">Engineering</div><div class="chapter-body">Started as an Associate Software Engineer at Accenture in Bengaluru, a useful early look at how large organisations actually work.</div></div>
+    <div class="chapter"><div class="chapter-head">Education</div><div class="chapter-body">MBA, Strategy &amp; Consulting, BITS Pilani (ongoing). Executive Certificate in Business Analytics, IIM Visakhapatnam. B.Tech, Biomedical Engineering, University of Calicut.</div></div>
+    <div class="chapter"><div class="chapter-head">Outside work</div><div class="chapter-body">I read seriously: history, governance, economics, the Indian Constitution, fiction. I write when something is worth saying, and speak when invited.</div></div>
 
-    <div class="chapter">
-      <div class="chapter-head">Teaching &amp; Co-Founding — 2016 to 2019</div>
-      <p class="chapter-body">Spent three years teaching GK and current affairs to UPSC aspirants at Naipunya IAS Academy and Career Launcher. Alongside that, co-founded Insight Learning Habitat in Ernakulam — part bookshop, part café, part thinking room for students, scholars, and teachers.</p>
-    </div>
-
-    <div class="chapter">
-      <div class="chapter-head">Entri — 8 Years and Counting</div>
-      <p class="chapter-body">Joined Entri in 2018 as a Team Lead. Stayed through every stage — building Entri TV, moving into strategy and business development, P&amp;L ownership, and eventually leading Learning and Impact. Eight years of zero-to-one and everything after.</p>
-    </div>
-
-    <div class="chapter">
-      <div class="chapter-head">What I'm Working On Now</div>
-      <p class="chapter-body">How to deliver maximum learning value to a user, in the least time, at the lowest cost — in their own language. Entri serves 15 million learners across vernacular India. AI is changing what's possible and I'm figuring out what that means in practice.</p>
-    </div>
-
-    <div class="chapter">
-      <div class="chapter-head">Education, Ongoing</div>
-      <p class="chapter-body">Executive Certificate in Business Analytics from IIM Visakhapatnam. Currently pursuing MBA from BITS Pilani — Work Integrated Learning Programme, Strategy and Consulting. Both alongside full-time work.</p>
-    </div>
-
-    <div class="chapter">
-      <div class="chapter-head">Outside of Work</div>
-      <p class="chapter-body">I read seriously — history, governance, EdTech, fiction, economics, the Indian Constitution. I write when something is worth saying. Still working out the larger questions.</p>
-    </div>
-
-    <div class="about-foot">
-      <div class="social">
-        <a class="slink" href="https://www.linkedin.com/in/aswinkr/" target="_blank" rel="noopener">↗ LinkedIn</a>
-        <a class="slink" href="mailto:hello@aswinkr.in">✉ hello@aswinkr.in</a>
-      </div>
+    <div class="block" style="margin-top:40px">
+      <div class="lbl">Current work</div>
+      <div id="proj-content"></div>
     </div>
   </section>
 
 </main>
 
-<script>
-// ── NAVIGATION ──────────────────────────────────────────────────────────────
-(function () {
-  const tabs  = document.querySelectorAll('.tab');
-  const pages = document.querySelectorAll('.page');
+<footer>
+  <div class="foot">
+    <span>Aswin K R · Ernakulam, Kerala</span>
+    <span>
+      <a href="mailto:hello@aswinkr.in">hello@aswinkr.in</a>
+      <a href="https://www.linkedin.com/in/aswinkr/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </span>
+  </div>
+</footer>
 
-  function show(id) {
-    tabs.forEach(t  => t.classList.remove('on'));
-    pages.forEach(p => p.classList.remove('on'));
-    const t = document.querySelector(`.tab[data-p="${id}"]`);
-    const p = document.getElementById(`p-${id}`);
-    if (t) t.classList.add('on');
-    if (p) p.classList.add('on');
+<script>
+// ── NAVIGATION ──
+(function () {
+  const tabs = document.querySelectorAll('.tab');
+  const pages = document.querySelectorAll('.page');
+  function show(id, push) {
+    if (!document.getElementById('p-' + id)) id = 'home';
+    tabs.forEach(t => t.classList.toggle('on', t.dataset.p === id));
+    pages.forEach(p => p.classList.toggle('on', p.id === 'p-' + id));
+    if (push !== false) history.replaceState(null, '', id === 'home' ? location.pathname : '#' + id);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
-
-  tabs.forEach(t => t.addEventListener('click', () => show(t.dataset.p)));
+  document.addEventListener('click', e => {
+    const el = e.target.closest('[data-p],[data-go]');
+    if (el) show(el.dataset.p || el.dataset.go);
+  });
+  show((location.hash || '#home').slice(1), false);
 })();
 
-// ── SLIDESHOW ────────────────────────────────────────────────────────────────
-(function () {
-  const slides = document.querySelectorAll('.slide');
-  const dots   = document.querySelectorAll('.sdot');
-  const ss     = document.getElementById('slideshow');
-  let cur = 0, timer;
-
-  function go(n) {
-    slides[cur].classList.remove('on');
-    dots[cur].classList.remove('on');
-    cur = (n + slides.length) % slides.length;
-    slides[cur].classList.add('on');
-    dots[cur].classList.add('on');
-  }
-
-  function start() { timer = setInterval(() => go(cur + 1), 4000); }
-  function stop()  { clearInterval(timer); }
-
-  dots.forEach(d => d.addEventListener('click', e => {
-    e.stopPropagation();
-    stop(); go(+d.dataset.s); start();
-  }));
-
-  ss.addEventListener('mouseenter', stop);
-  ss.addEventListener('mouseleave', start);
-  start();
-})();
-
-// ── HELPERS ──────────────────────────────────────────────────────────────────
+// ── HELPERS ──
 function x(s) {
   if (s == null) return '';
-  return String(s)
-    .replace(/&/g,'&amp;').replace(/</g,'&lt;')
-    .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
-
+function low(v) { return String(v || '').trim().toLowerCase(); }
 function stars(n) {
   if (!n) return '';
   const s = String(n);
-  // Handle ★-character format stored in Excel cells
-  if (s.includes('★')) {
-    const count = (s.match(/★/g) || []).length;
-    return '★'.repeat(count) + '☆'.repeat(Math.max(0, 5 - count));
-  }
-  const v = Math.min(5, Math.max(0, parseInt(s) || 0));
-  return '★'.repeat(v) + '☆'.repeat(5 - v);
+  const v = s.includes('★') ? (s.match(/★/g) || []).length : Math.min(5, Math.max(0, parseInt(s) || 0));
+  return '★'.repeat(v) + '☆'.repeat(Math.max(0, 5 - v));
 }
-
-// Convert Excel serial date numbers to readable strings
 function fmtDate(v) {
-  if (!v && v !== 0) return '';
+  if (v == null || v === '') return '';
+  if (v instanceof Date) return v.toLocaleDateString('en-IN', { year: 'numeric', month: 'short' });
   const n = parseFloat(String(v).trim());
   if (!isNaN(n) && n > 40000) {
-    // Excel epoch offset: days since 1899-12-30
-    const d = new Date(Math.round((n - 25569) * 86400 * 1000));
-    return d.toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' });
+    return new Date(Math.round((n - 25569) * 86400000)).toLocaleDateString('en-IN', { year: 'numeric', month: 'short' });
   }
   return String(v).trim();
 }
-
-function typeTag(t) {
-  const low = String(t || '').toLowerCase();
-  if (low === 'personal')     return `<span class="tag tag-p">Personal</span>`;
-  if (low === 'professional') return `<span class="tag tag-pr">Professional</span>`;
-  if (t) return `<span class="tag tag-p">${x(t)}</span>`;
-  return '';
+function safeUrl(u) {
+  u = String(u || '').trim();
+  return /^https?:\/\//i.test(u) ? u : '';
 }
+const empty = msg => `<p class="empty">${msg}</p>`;
 
-function loader() {
-  return '<div class="dots-loader"><div class="d"></div><div class="d"></div><div class="d"></div></div>';
-}
-
-// ── DEMO / FALLBACK DATA ──────────────────────────────────────────────────────
+// ── FALLBACK DATA (used only if the spreadsheet can't be loaded) ──
 const DEMO = {
-  reading: [
-    { title: 'The Anarchy', author: 'William Dalrymple', progress: '62%' },
-    { title: 'Working in Public', author: 'Nadia Eghbal', progress: '40%' },
+  cases: [
+    { title: 'Building a new vertical from zero to ₹1 Cr monthly revenue', context: 'Entri · Commerce upskilling', type: 'From my work', problem: 'Launch a new category with no existing playbook and make it a meaningful revenue line.', approach: 'Set up a cross-functional squad that owned the vertical end to end, from acquisition to product to delivery.', outcome: 'Reached ₹1 Cr in monthly revenue. The squad design became the template for the rest of the organisation.', url: '', featured: 'yes' },
+    { title: 'Partnerships as a distribution engine', context: 'Entri · Content partnerships', type: 'From my work', problem: 'Expand the catalogue and reach without building every course in-house.', approach: 'Built a partnerships programme from scratch and designed revenue-share models that worked for both sides.', outcome: 'Onboarded 25+ partners under structured revenue models.', url: '', featured: 'yes' },
+    { title: 'Root-causing a stalled test-prep category', context: 'Entri · Civil engineering test prep', type: 'From my work', problem: 'A category was underperforming and the reasons were unclear.', approach: 'Ran a structured root-cause analysis using an issue-tree approach, then turned it into a tracker for the category team.', outcome: 'A clear set of priority issues and a working tracker the category manager runs on.', url: '', featured: 'yes' },
   ],
-  projects: [
-    { title: 'Personal Website', description: 'Building this site as a public thinking space — a place to write and curate.', type: 'Personal', status: 'Active' },
-    { title: 'Learning Impact Framework', description: 'Defining what maximum learning value means in practice for vernacular India.', type: 'Professional', status: 'Active' },
-    { title: 'Insight Learning Habitat', description: 'Co-founded a bookshop, café, and thinking room in Ernakulam.', type: 'Personal', status: 'Past' },
-  ],
-  quotes: [
-    { text: 'Do not seek me in my words; I am hidden within my thoughts.', author: 'Unknown', featured: 'yes' },
-    { text: 'The reading of all good books is like conversation with the finest minds of past centuries.', author: 'René Descartes', featured: 'yes' },
-    { text: "An organisation's ability to learn, and translate that learning into action rapidly, is the ultimate competitive advantage.", author: 'Jack Welch', featured: 'yes' },
-  ],
-  writings: [
-    { title: 'On Platform Economics in Education', description: 'How network effects play out differently when the product is learning.', date: '2024-11-01', type: 'Professional', url: '' },
-    { title: 'What I Learned Teaching UPSC', description: 'Three years at the whiteboard changed how I think about knowledge transfer.', date: '2024-06-15', type: 'Personal', url: '' },
-  ],
-  books: [
-    { title: 'Thinking, Fast and Slow', author: 'Daniel Kahneman', stars: 5, note: 'Essential. Changed how I think about decisions.', category: 'Psychology', status: 'read' },
-    { title: "The Innovator's Dilemma", author: 'Clayton Christensen', stars: 4, note: 'Core text for anyone building in fast-moving markets.', category: 'Business', status: 'read' },
-  ],
-  garden: [
-    { domain: 'EdTech', title: 'Why Vernacular Matters', body: 'Language is not just a medium of instruction — it is the substrate of thought. Building in English for India is building for 3%. The other 97% think, dream, and learn in languages we have largely ignored.' },
-    { domain: 'Platform Economics', title: 'Network Effects in Learning', body: 'Most EdTech companies mistake content delivery for learning. The real network effect in education is when learners help each other — cohort learning, peer explanation, community accountability.' },
-  ],
+  writings: [], books: [], reading: [], quotes: [], garden: [], projects: []
 };
 
-// ── RENDER ────────────────────────────────────────────────────────────────────
-
-function renderHomeReading(data) {
-  const el = document.getElementById('h-reading');
-  if (!data.length) { el.innerHTML = '<p class="empty">Nothing here yet.</p>'; return; }
-  el.innerHTML = data.map(b => `
-    <div class="reading-item">
-      <div class="spine"></div>
-      <div class="r-info">
-        <div class="r-title">${x(b.title)}</div>
-        <div class="r-auth">${x(b.author)}</div>
-      </div>
-      ${b.progress ? `<div class="r-prog">${x(b.progress)}</div>` : ''}
-    </div>
-  `).join('');
+// ── RENDER ──
+function caseCard(c) {
+  const isDissect = /dissect|teardown/i.test(c.type || '');
+  const url = safeUrl(c.url);
+  const row = (k, v) => v ? `<div class="case-row"><div class="case-k">${k}</div><div class="case-v">${x(v)}</div></div>` : '';
+  return `
+    <article class="case">
+      <div class="case-top"><h3>${x(c.title)}</h3>${c.type ? `<span class="tag ${isDissect ? 'tag-b' : ''}">${x(c.type)}</span>` : ''}</div>
+      ${c.context ? `<div class="case-ctx">${x(c.context)}</div>` : ''}
+      ${row('Problem', c.problem)}${row('Approach', c.approach)}${row('Outcome', c.outcome)}
+      ${url ? `<a class="case-link" href="${x(url)}" target="_blank" rel="noopener">Read the full case ↗</a>` : ''}
+    </article>`;
 }
 
-function renderHomeProjects(data) {
-  const el = document.getElementById('h-projects');
-  const active = data.filter(p => String(p.status||'').toLowerCase() === 'active');
-  if (!active.length) { el.innerHTML = '<p class="empty">Nothing active right now.</p>'; return; }
-  el.innerHTML = active.map(p => `
-    <div class="card">
-      <div class="card-head"><div class="card-title">${x(p.title)}</div>${typeTag(p.type)}</div>
-      <div class="card-desc">${x(p.description)}</div>
-    </div>
-  `).join('');
-}
+function renderCases(data) {
+  const home = document.getElementById('h-cases');
+  const featured = data.filter(c => low(c.featured) === 'yes').slice(0, 3);
+  home.innerHTML = (featured.length ? featured : data.slice(0, 3)).map(caseCard).join('') || empty('Case studies coming soon.');
 
-function renderHomeQuotes(data) {
-  const el = document.getElementById('h-quotes');
-  const featured = data.filter(q => String(q.featured||'').toLowerCase() === 'yes').slice(0, 3);
-  if (!featured.length) { el.innerHTML = '<p class="empty">Nothing here yet.</p>'; return; }
-  el.innerHTML = featured.map(q => `
-    <div class="qhome-item">
-      <div class="qhome-text">"${x(q.text)}"</div>
-      <div class="qhome-author">— ${x(q.author)}</div>
-    </div>
-  `).join('');
+  const list = document.getElementById('c-list');
+  const fbox = document.getElementById('case-filters');
+  const types = [...new Set(data.map(c => String(c.type || '').trim()).filter(Boolean))];
+  let cur = 'All';
+  function draw() {
+    const items = cur === 'All' ? data : data.filter(c => String(c.type || '').trim() === cur);
+    list.innerHTML = items.map(caseCard).join('') || empty('Case studies coming soon.');
+    fbox.innerHTML = types.length > 1 ? ['All', ...types].map(t => `<button class="chip ${t === cur ? 'on' : ''}" data-t="${x(t)}">${x(t)}</button>`).join('') : '';
+  }
+  fbox.addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { cur = b.dataset.t; draw(); } });
+  draw();
 }
 
 function renderWriting(data) {
   const el = document.getElementById('w-list');
-  if (!data.length) { el.innerHTML = '<p class="empty">Nothing published yet.</p>'; return; }
+  if (!data.length) { el.innerHTML = empty('Nothing published yet.'); return; }
   el.innerHTML = data.map(w => {
-    const hasUrl = w.url && String(w.url).trim() && String(w.url).trim() !== '#';
-    const titleEl = hasUrl
-      ? `<a class="wtitle-link" href="${x(w.url)}" target="_blank" rel="noopener">${x(w.title)} ↗</a>`
-      : `<span class="wtitle-nolink">${x(w.title)}</span>`;
-    return `
-      <div class="witem">
-        <div class="witem-head">${titleEl}${typeTag(w.type)}</div>
-        ${w.date ? `<div class="wdate">${x(fmtDate(w.date))}</div>` : ''}
-        ${w.description ? `<div class="wdesc">${x(w.description)}</div>` : ''}
-      </div>
-    `;
+    const url = safeUrl(w.url);
+    const t = url ? `<a class="wtitle" href="${x(url)}" target="_blank" rel="noopener">${x(w.title)} ↗</a>` : `<span class="wtitle">${x(w.title)}</span>`;
+    return `<div class="witem">
+      <div class="witem-head">${t}${w.type ? `<span class="tag">${x(w.type)}</span>` : ''}</div>
+      ${w.date ? `<div class="wdate">${x(fmtDate(w.date))}</div>` : ''}
+      ${w.description ? `<div class="wdesc">${x(w.description)}</div>` : ''}
+    </div>`;
   }).join('');
-}
-
-function renderProjects(data) {
-  const el = document.getElementById('proj-content');
-  const active = data.filter(p => String(p.status||'').toLowerCase() === 'active');
-  const past   = data.filter(p => String(p.status||'').toLowerCase() !== 'active');
-  let html = '';
-
-  function block(label, items) {
-    if (!items.length) return '';
-    return `
-      <div class="psec-block">
-        <div class="psec-head">${label}</div>
-        ${items.map(p => `
-          <div class="card">
-            <div class="card-head"><div class="card-title">${x(p.title)}</div>${typeTag(p.type)}</div>
-            <div class="card-desc">${x(p.description)}</div>
-          </div>
-        `).join('')}
-      </div>
-    `;
-  }
-
-  html = block('Active', active) + block('Past', past);
-  el.innerHTML = html || '<p class="empty">No projects yet.</p>';
 }
 
 function renderGarden(data) {
   const el = document.getElementById('garden-list');
-  if (!data.length) { el.innerHTML = '<p class="empty">The garden is just a seed right now.</p>'; return; }
-  el.innerHTML = data.map(g => `
+  el.innerHTML = data.length ? data.map(g => `
     <div class="gitem">
-      <div class="gdomain">${x(g.domain)}</div>
+      ${g.domain ? `<div class="gdomain">${x(g.domain)}</div>` : ''}
       <div class="gtitle">${x(g.title)}</div>
       <div class="gbody">${x(g.body)}</div>
-    </div>
-  `).join('');
+    </div>`).join('') : empty('The garden is just a seed right now.');
 }
 
-function renderBooks(reading, books) {
+function renderLibrary(reading, books) {
   const el = document.getElementById('books-content');
   let html = '';
-
-  if (reading.length) {
-    html += `
-      <div class="bsec-block">
-        <div class="sec-label">Currently Reading</div>
-        ${reading.map(b => `
-          <div class="bcard">
-            <div class="bspine" style="background:#f59e0b"></div>
-            <div class="binfo">
-              <div class="btitle">${x(b.title)}</div>
-              <div class="bauthor">${x(b.author)}</div>
-              ${b.progress ? `<div class="bmeta"><span class="bprog">${x(b.progress)}</span></div>` : ''}
-            </div>
-          </div>
-        `).join('')}
-      </div>
-    `;
-  }
-
-  const read = books.filter(b => String(b.status||'').toLowerCase() === 'read');
-  if (read.length) {
-    html += `
-      <div class="bsec-block">
-        <div class="sec-label">Read This Year</div>
-        ${read.map(b => `
-          <div class="bcard">
-            <div class="bspine" style="background:var(--accent)"></div>
-            <div class="binfo">
-              <div class="btitle">${x(b.title)}</div>
-              <div class="bauthor">${x(b.author)}</div>
-              <div class="bmeta">
-                ${b.stars ? `<span class="bstars">${stars(b.stars)}</span>` : ''}
-                ${b.category ? `<span class="bcat">${x(b.category)}</span>` : ''}
-              </div>
-              ${b.note ? `<div class="bnote">${x(b.note)}</div>` : ''}
-            </div>
-          </div>
-        `).join('')}
-      </div>
-    `;
-  }
-
-  el.innerHTML = html || '<p class="empty">No books recorded yet.</p>';
+  if (reading.length) html += `<div class="block"><div class="lbl">Currently reading</div>${reading.map(b => `
+    <div class="bcard"><div class="bspine now"></div><div class="binfo">
+      <div class="btitle">${x(b.title)}</div><div class="bauthor">${x(b.author)}</div>
+      ${b.progress ? `<div class="bmeta"><span class="bprog">${x(b.progress)}</span></div>` : ''}
+    </div></div>`).join('')}</div>`;
+  const read = books.filter(b => low(b.status) === 'read');
+  if (read.length) html += `<div class="block"><div class="lbl">Read this year</div>${read.map(b => `
+    <div class="bcard"><div class="bspine"></div><div class="binfo">
+      <div class="btitle">${x(b.title)}</div><div class="bauthor">${x(b.author)}</div>
+      <div class="bmeta">${b.stars ? `<span class="bstars">${stars(b.stars)}</span>` : ''}${b.category ? `<span class="bcat">${x(b.category)}</span>` : ''}</div>
+      ${b.note ? `<div class="bnote">${x(b.note)}</div>` : ''}
+    </div></div>`).join('')}</div>`;
+  el.innerHTML = html || empty('No books recorded yet.');
 }
 
 function renderQuotes(data) {
-  const el = document.getElementById('q-list');
-  if (!data.length) { el.innerHTML = '<p class="empty">No quotes yet.</p>'; return; }
-  el.innerHTML = data.map(q => `
-    <div class="qpage-item">
-      <div class="qpage-text">"${x(q.text)}"</div>
-      <div class="qpage-auth">— ${x(q.author)}</div>
-    </div>
-  `).join('');
+  document.getElementById('q-list').innerHTML = data.length ? data.map(q => `
+    <div class="qitem"><div class="qtext">"${x(q.text)}"</div><div class="qauth">— ${x(q.author)}</div></div>`).join('') : empty('No quotes yet.');
+}
+
+function renderProjects(data) {
+  const active = data.filter(p => low(p.status) === 'active');
+  document.getElementById('proj-content').innerHTML = active.length ? active.map(p => `
+    <div class="pcard"><h3>${x(p.title)}</h3><p>${x(p.description)}</p></div>`).join('') : empty('Nothing listed right now.');
 }
 
 function renderAll(d) {
-  renderHomeReading(d.reading);
-  renderHomeProjects(d.projects);
-  renderHomeQuotes(d.quotes);
+  renderCases(d.cases.length ? d.cases : DEMO.cases);
   renderWriting(d.writings);
-  renderProjects(d.projects);
   renderGarden(d.garden);
-  renderBooks(d.reading, d.books);
+  renderLibrary(d.reading, d.books);
   renderQuotes(d.quotes);
+  renderProjects(d.projects);
 }
 
-// ── LOAD XLSX ─────────────────────────────────────────────────────────────────
-
-// Each sheet has:
-//   row 1 — section title (e.g. "  READING")
-//   row 2 — instructions
-//   row 3 — column headers (with leading spaces)
-//   row 4+ — data
-// range:2 tells SheetJS to treat row 3 (0-indexed row 2) as the header row.
+// ── LOAD SPREADSHEET ──
+// Each sheet: row 1 title, row 2 instructions, row 3 column headers, row 4+ data.
 function sheet(wb, name) {
   const s = wb.Sheets[name];
   if (!s) return [];
-  const rows = XLSX.utils.sheet_to_json(s, { defval: '', range: 2 });
-  // Trim leading/trailing spaces from every key and string value,
-  // then drop rows where every value is empty.
-  return rows
+  return XLSX.utils.sheet_to_json(s, { defval: '', range: 2 })
     .map(row => {
-      const clean = {};
-      for (const [k, v] of Object.entries(row)) {
-        clean[String(k).trim()] = typeof v === 'string' ? v.trim() : v;
-      }
-      return clean;
+      const o = {};
+      for (const [k, v] of Object.entries(row)) o[String(k).trim()] = typeof v === 'string' ? v.trim() : v;
+      return o;
     })
     .filter(row => Object.values(row).some(v => v !== '' && v != null));
 }
 
 async function loadData() {
-  // Try data.xlsx first, then fallback filenames for convenience
-  const candidates = ['data.xlsx', 'Perosonal Site.xlsx', 'Personal Site.xlsx'];
-  let loaded = false;
-
-  for (const fname of candidates) {
+  for (const f of ['data.xlsx', 'Personal Site.xlsx', 'Perosonal Site.xlsx']) {
     try {
-      const res = await fetch(fname);
+      const res = await fetch(f, { cache: 'no-cache' });
       if (!res.ok) continue;
-      const buf = await res.arrayBuffer();
-      const wb  = XLSX.read(buf, { type: 'array' });
+      const wb = XLSX.read(await res.arrayBuffer(), { type: 'array' });
       renderAll({
-        reading:  sheet(wb, 'reading'),
-        projects: sheet(wb, 'projects'),
-        quotes:   sheet(wb, 'quotes'),
-        writings: sheet(wb, 'writings'),
-        books:    sheet(wb, 'books'),
-        garden:   sheet(wb, 'garden'),
+        cases: sheet(wb, 'cases'), writings: sheet(wb, 'writings'), garden: sheet(wb, 'garden'),
+        reading: sheet(wb, 'reading'), books: sheet(wb, 'books'), quotes: sheet(wb, 'quotes'), projects: sheet(wb, 'projects'),
       });
-      loaded = true;
-      break;
-    } catch (_) { /* try next */ }
+      return;
+    } catch (_) {}
   }
-
-  if (!loaded) {
-    console.warn('data.xlsx not found — showing demo content.');
-    renderAll(DEMO);
-  }
+  renderAll(DEMO);
 }
-
-loadData();
+if (window.XLSX) loadData(); else renderAll(DEMO);
 </script>
 </body>
 </html>
