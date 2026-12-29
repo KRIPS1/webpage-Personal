@@ -1,0 +1,6 @@
+# GitHub Pages runs Jekyll by default. Folders starting with "_" (like _src) are not published.
+exclude:
+  - LAUNCH.md
+  - README.md
+include:
+  - llms.txt

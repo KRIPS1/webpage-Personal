@@ -1,0 +1,6 @@
+# Search engines and AI search/answer crawlers are welcome.
+# AI training crawlers are also allowed (decision 2026-12-29).
+User-agent: *
+Allow: /
+
+Sitemap: https://aswin.live/sitemap.xml

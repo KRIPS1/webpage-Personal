@@ -1,0 +1,121 @@
+[
+ {
+  "path": "/",
+  "og": "home",
+  "h1": "Sales, growth and business consulting for founders in the UAE, GCC and Kerala",
+  "title": "Aswin K. R. — Sales & Growth Consultant, UAE & Kerala",
+  "noindex": false
+ },
+ {
+  "path": "/services/",
+  "og": "services",
+  "h1": "Consulting services",
+  "title": "Consulting Services: Sales, Growth & P&L | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/services/sales-systems/",
+  "og": "sales-systems",
+  "h1": "Sales that don’t depend on the founder",
+  "title": "Sales Systems Consultant for Founders | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/services/growth-funnels/",
+  "og": "growth-funnels",
+  "h1": "Find where your funnel leaks, and fix that first",
+  "title": "Growth & Funnel Consultant for Founders | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/services/business-pnl/",
+  "og": "business-pnl",
+  "h1": "Growth that makes money, not just revenue",
+  "title": "Business & P&L Consultant for Founders | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/services/ai-automation/",
+  "og": "ai-automation",
+  "h1": "Automate the repetitive work around sales and operations",
+  "title": "AI Workflow & Process Automation | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/uae-gcc/",
+  "og": "uae-gcc",
+  "h1": "Sales and growth consulting for founders in the UAE and GCC",
+  "title": "Sales & Growth Consultant in the UAE and GCC | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/kerala/",
+  "og": "kerala",
+  "h1": "Sales and growth consulting for founders in Kerala",
+  "title": "Sales & Growth Consultant in Kerala (Kochi) | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/case-studies/",
+  "og": "case-studies",
+  "h1": "Case studies",
+  "title": "Case Studies: Sales, Growth and P&L Work | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/about/",
+  "og": "about",
+  "h1": "About Aswin K. R.",
+  "title": "About Aswin K. R. — Sales, Growth & Business Consultant",
+  "noindex": false
+ },
+ {
+  "path": "/insights/",
+  "og": "insights",
+  "h1": "Insights",
+  "title": "Insights for Founders on Sales and Growth | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/insights/make-sales-work-without-the-founder/",
+  "og": "make-sales-work-without-the-founder",
+  "h1": "How do you make sales work without the founder?",
+  "title": "How to Make Sales Work Without the Founder | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/insights/funnel-problem-or-sales-problem/",
+  "og": "funnel-problem-or-sales-problem",
+  "h1": "Is it a funnel problem or a sales problem? How to find where growth leaks",
+  "title": "Funnel Problem or Sales Problem? Find the Leak | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/contact/",
+  "og": "contact",
+  "h1": "Contact",
+  "title": "Contact Aswin K. R. on WhatsApp",
+  "noindex": false
+ },
+ {
+  "path": "/reading/",
+  "og": "default",
+  "h1": "Reading, quotes and side projects",
+  "title": "Reading, Quotes and Side Projects | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/privacy/",
+  "og": "default",
+  "h1": "Privacy policy",
+  "title": "Privacy Policy | Aswin K. R.",
+  "noindex": false
+ },
+ {
+  "path": "/404.html",
+  "og": "default",
+  "h1": "Page not found",
+  "title": "Page not found | Aswin K. R.",
+  "noindex": true
+ }
+]

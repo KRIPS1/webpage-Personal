@@ -1,0 +1,55 @@
+// Case studies from Aswin's own operating work. Figures are withheld where confidential.
+// Wording was masked and approved on 2026-12-29. Add client work only with real, agreed results.
+
+export const CASES = [
+  {
+    id: 'new-revenue-vertical',
+    title: 'Building a new revenue vertical from zero',
+    context: 'Consumer EdTech company · launching a new category with no existing playbook',
+    problem: 'Launch a new category and turn it into a meaningful revenue line, without an existing team or playbook to copy.',
+    did: 'Set up a cross-functional squad that owned the vertical end to end, from acquisition through product to delivery.',
+    result: 'The vertical grew into a significant monthly revenue line. The squad design became the template for how the rest of the organisation was structured.',
+    role: 'I set up the squad and its operating model.',
+    tags: ['Sales systems', 'Growth'],
+  },
+  {
+    id: 'partnerships',
+    title: 'Partnerships as a distribution engine',
+    context: 'Consumer EdTech company · content partnerships',
+    problem: 'Expand the catalogue and reach new learners without building every course in-house.',
+    did: 'Built a partnerships programme from scratch and designed revenue-share models that worked for both the company and its partners.',
+    result: '25+ partners onboarded under structured revenue-share models.',
+    role: 'I built the programme and designed the commercial models.',
+    tags: ['Growth', 'P&L'],
+  },
+  {
+    id: 'stalled-category',
+    title: 'Root-causing a stalled test-prep category',
+    context: 'Consumer EdTech company · a test-prep category',
+    problem: 'A category was underperforming, and nobody could say clearly why.',
+    did: 'Ran a structured root-cause analysis with an issue tree, tested each branch against data, and turned the findings into a tracker for the category team.',
+    result: 'A clear, ranked set of priority issues, and a working tracker the category manager now runs on.',
+    role: 'I ran the analysis and built the tracker with the category team.',
+    tags: ['Sales systems', 'Growth'],
+  },
+  {
+    id: 'cost-to-serve',
+    title: 'Cutting the cost to serve each learner',
+    context: 'Consumer EdTech company · unit economics',
+    problem: 'Serving each learner cost too much for the business to scale profitably.',
+    did: 'Broke cost to serve into its drivers and went after the largest: back-office efficiency, revenue-share terms with partners, and content spend.',
+    result: 'In progress, with a target to cut the cost per learner substantially without hurting learning outcomes.',
+    role: 'I lead the programme.',
+    tags: ['P&L'],
+  },
+  {
+    id: 'gcc-market-entry',
+    title: 'Market entry: upskilling in the GCC',
+    context: 'Consumer EdTech company · international expansion research',
+    problem: 'Is the GCC upskilling market worth entering, and if so, how?',
+    did: 'Sized the opportunity and assessed demand, competition and entry routes in a structured market-entry study.',
+    result: 'A market-entry assessment for leadership to base the decision on.',
+    role: 'I did the sizing and the assessment.',
+    tags: ['P&L', 'GCC'],
+  },
+];

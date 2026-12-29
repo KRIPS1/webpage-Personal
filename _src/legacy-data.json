@@ -1,0 +1,220 @@
+{
+ "reading": [
+  {
+   "title": "Indian Rainbow (ഇന്ത്യൻ റെയിൻബോ)",
+   "author": "LT.COLONEL Dr.SONIA CHERIAN",
+   "progress": "Started"
+  },
+  {
+   "title": "Counsels and Maxims",
+   "author": "Arthur Schopenhauer",
+   "progress": "Halfway through · reading slowly"
+  }
+ ],
+ "projects": [
+  {
+   "title": "Cost-to-serve programme",
+   "description": "Reducing what it costs to serve each learner without hurting outcomes, by working on back-office efficiency, partner revenue-share terms and content spend.",
+   "type": "Professional",
+   "status": "Active"
+  },
+  {
+   "title": "Outcome-led course delivery",
+   "description": "Redesigning how courses are delivered and how learners are onboarded, to lift completion and placement while lowering delivery costs.",
+   "type": "Professional",
+   "status": "Active"
+  },
+  {
+   "title": "Learner experience and quality",
+   "description": "Raising the quality of the learner experience: faster turnaround, better live sessions and doubt resolution, AI-assisted content and placement readiness.",
+   "type": "Professional",
+   "status": "Active"
+  },
+  {
+   "title": "Chona Charitham",
+   "description": "wrting attempt to tell a story of a unknown fighter in the back drop of Tipu's era and hills of wayanad",
+   "type": "Personal",
+   "status": "Active"
+  },
+  {
+   "title": "AI agents for UPSC aspirants",
+   "description": "Buidling a AI system helpful for UPSC aspirants to learn and revise better",
+   "type": "Personal",
+   "status": "Active"
+  }
+ ],
+ "quotes": [
+  {
+   "text": "Human dignity comes from the ability to make choices",
+   "author": "Aristotle",
+   "featured": "yes"
+  },
+  {
+   "text": "Health, Love, Purpose -> Goals woth pursuing in life - in that order",
+   "author": "Naval Ravikant",
+   "featured": "yes"
+  },
+  {
+   "text": "The Constitution is not a mere lawyers' document, it is a vehicle of Life, and its spirit is always the spirit of Age.",
+   "author": "B. R. Ambedkar",
+   "featured": "yes"
+  },
+  {
+   "text": "Hate the sin not the sinner",
+   "author": "Gandhi",
+   "featured": "yes"
+  },
+  {
+   "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+   "author": "James Clear",
+   "featured": "yes"
+  },
+  {
+   "text": "വിശപ്പാണ് ഏറ്റവും വലിയ സത്യം, ഭ്രാന്തിനു പോലും അതിനെ ഇല്ലാതാക്കാൻ കഴിയില്ല.",
+   "author": "Balachandran Chullikkad",
+   "featured": "yes"
+  },
+  {
+   "text": "Get into Trouble, Make Mistakes, Fight, Love and Live",
+   "author": "Unknown",
+   "featured": "Yes"
+  },
+  {
+   "text": "Do work and step back - thats the only way to serinity",
+   "author": "Unknown",
+   "featured": "yes"
+  }
+ ],
+ "cases": [
+  {
+   "title": "Building a new revenue vertical from zero",
+   "context": "Consumer EdTech · New category launch",
+   "type": "From my work",
+   "problem": "Launch a new category with no existing playbook and make it a meaningful revenue line.",
+   "approach": "Set up a cross-functional squad that owned the vertical end to end, from acquisition to product to delivery.",
+   "outcome": "Grew it into a significant monthly revenue line. The squad design became the template for the rest of the organisation.",
+   "url": null,
+   "featured": "yes"
+  },
+  {
+   "title": "Partnerships as a distribution engine",
+   "context": "Consumer EdTech · Content partnerships",
+   "type": "From my work",
+   "problem": "Expand the catalogue and reach without building every course in-house.",
+   "approach": "Built a partnerships programme from scratch and designed revenue-share models that worked for both sides.",
+   "outcome": "Onboarded 25+ partners under structured revenue models.",
+   "url": null,
+   "featured": "yes"
+  },
+  {
+   "title": "Root-causing a stalled test-prep category",
+   "context": "Consumer EdTech · Test-prep category",
+   "type": "From my work",
+   "problem": "A category was underperforming and the reasons were unclear.",
+   "approach": "Ran a structured root-cause analysis using an issue-tree approach, then turned it into a tracker for the category team.",
+   "outcome": "A clear set of priority issues and a working tracker the category manager runs on.",
+   "url": null,
+   "featured": "yes"
+  },
+  {
+   "title": "Cutting the cost to serve each learner",
+   "context": "Consumer EdTech · Unit economics",
+   "type": "From my work",
+   "problem": "Serving each learner cost too much for the business to scale profitably.",
+   "approach": "Broke cost-to-serve into its drivers and attacked the biggest ones: back-office efficiency, revenue-share negotiation and content spend.",
+   "outcome": "In progress, with a target to cut the cost per learner substantially.",
+   "url": null,
+   "featured": "no"
+  },
+  {
+   "title": "Market entry: upskilling in the GCC",
+   "context": "Consumer EdTech · International expansion research",
+   "type": "From my work",
+   "problem": "Is the GCC upskilling market worth entering, and how?",
+   "approach": "Sized the opportunity and assessed demand, competition and entry routes in a structured market-entry study.",
+   "outcome": "A market-entry assessment for leadership.",
+   "url": null,
+   "featured": "no"
+  }
+ ],
+ "writings": [
+  {
+   "title": "Why Great Content Still Fails to Create Learning Outcomes",
+   "description": "Most online or offline cohort-based learning programs struggle to create real learning outcomes. Despite live classes, top mentors, reminders, WhatsApp nudges, and discipline mechanisms — a significant percentage of learners drop out midway",
+   "date": "2026-01-01",
+   "type": "Research",
+   "url": "https://www.linkedin.com/pulse/why-great-content-still-fails-create-learning-outcomes-aswin-k-r-sccuc/"
+  },
+  {
+   "title": "AI Models & Token Economics made simple",
+   "description": "Decoding AI models. Sharpening business decisions.a cheatsheet",
+   "date": "2026-04-01",
+   "type": "Business",
+   "url": "https://krips1.github.io/AI_token_cheatsheet/"
+  },
+  {
+   "title": "Life Lessons",
+   "description": "Presntation done for a the final year studnets at SCET",
+   "date": "2025-04-01",
+   "type": "Talk",
+   "url": "https://docs.google.com/presentation/d/13vh3yzSbFZH-jN54_NugZXsXrYMKyiAwqwCdF9QIN5A/edit?usp=sharing"
+  },
+  {
+   "title": "AI Won't Solve the\nProductivity Problem\nUntil ERPs Catch Up",
+   "description": "Everyone is celebrating AI's arrival in the workplace. But the real engine of enterprise operations — the ERP — is still largely untouched. And that changes everything.",
+   "date": "2026-04-01",
+   "type": "Thoughts",
+   "url": "https://www.linkedin.com/pulse/ai-wont-solve-productivity-problem-until-erps-catch-up-aswin-k-r-rwfxc"
+  }
+ ],
+ "books": [
+  {
+   "title": "Building India's Upstarts",
+   "author": "Narasimhan Raghavan",
+   "stars": "★★★★★",
+   "note": "Most pragmatic story and guide to build sucessfull bootstrapped companines. Unlike the books i read earlier, this is more relvant for Indian context and more practical",
+   "category": "Business",
+   "status": "read"
+  },
+  {
+   "title": "Pax Indica",
+   "author": "Sasi Throor",
+   "stars": "★★★★★",
+   "note": "Good Beginers guide for geoplolitcs and indias foreign policy. slightly over optimistic for India",
+   "category": "Geopolitics",
+   "status": "read"
+  },
+  {
+   "title": "Srinarayana Guru",
+   "author": "M K Sanu",
+   "stars": "★★★★★",
+   "note": "Life of Srinarayana Guru and a critical walkthrough of scio economic conditions in kerala in his times",
+   "category": "Biography",
+   "status": "read"
+  },
+  {
+   "title": "Sathyan Anthikadinte Grameenar",
+   "author": "Thaha Madayi",
+   "stars": "★★★★",
+   "note": "Glorifying the Gramam romanticism of sathyan anthikad. good to know the behind the screen life of some of the great actors & the homeworks they do for a charector",
+   "category": "memoir",
+   "status": "read"
+  },
+  {
+   "title": "Smaraka Shilakal",
+   "author": "Punathil Kunjabdhulla",
+   "stars": "★★★★",
+   "note": null,
+   "category": "Fiction",
+   "status": "read"
+  },
+  {
+   "title": "കല്യാണിയെന്നും ദാക്ഷായണിയെന്നും പേരായ രണ്ട് സ്ത്രീകളുടെ കത",
+   "author": "ആർ. രാജശ്രീ",
+   "stars": "★★★★★",
+   "note": "വിപ്ലവകരമായ ഒരു വായനാനുഭവം! നാട്ടുഭാഷയിൽ അതിശയിപ്പിക്കുന്ന ഒരു പെണ്ണെഴുത്ത്!",
+   "category": "Fiction",
+   "status": "read"
+  }
+ ]
+}
